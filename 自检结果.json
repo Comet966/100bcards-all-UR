@@ -1,0 +1,447 @@
+{
+  "target": "http://127.0.0.1:8782/",
+  "summary": {
+    "base:1": {
+      "label": "基础包",
+      "packs": 10,
+      "UR": 10,
+      "others": []
+    },
+    "goldFamous:1": {
+      "label": "黄金名人包",
+      "packs": 10,
+      "UR": 10,
+      "others": []
+    },
+    "famous:1": {
+      "label": "名人包",
+      "packs": 8,
+      "UR": 8,
+      "others": []
+    },
+    "women:1": {
+      "label": "女性包（走筛选池 drawFiltered）",
+      "packs": 8,
+      "UR": 8,
+      "others": []
+    },
+    "kid:1": {
+      "label": "儿童包（走筛选池 + 年龄限制）",
+      "packs": 8,
+      "UR": 8,
+      "others": []
+    },
+    "europe:1": {
+      "label": "欧洲包（走地区池）",
+      "packs": 8,
+      "UR": 8,
+      "others": []
+    },
+    "past:1": {
+      "label": "前世包（按名字生成，故意保持原逻辑）",
+      "packs": 4,
+      "UR": 0,
+      "others": [
+        "N:德米特·厄兹蒂尔克",
+        "N:艾亚娜·砖窑户",
+        "N:安东妮娅·安东尼乌斯",
+        "N:伊西特·棕榈园人"
+      ]
+    }
+  },
+  "results": [
+    {
+      "pack": "base:1",
+      "label": "基础包",
+      "drew": 1,
+      "grade": "UR",
+      "name": "王羲之"
+    },
+    {
+      "pack": "base:1",
+      "label": "基础包",
+      "drew": 1,
+      "grade": "UR",
+      "name": "奥古斯都"
+    },
+    {
+      "pack": "base:1",
+      "label": "基础包",
+      "drew": 1,
+      "grade": "UR",
+      "name": "亚伯拉罕·林肯"
+    },
+    {
+      "pack": "base:1",
+      "label": "基础包",
+      "drew": 1,
+      "grade": "UR",
+      "name": "阿道夫·希特勒"
+    },
+    {
+      "pack": "base:1",
+      "label": "基础包",
+      "drew": 1,
+      "grade": "UR",
+      "name": "蒋介石"
+    },
+    {
+      "pack": "base:1",
+      "label": "基础包",
+      "drew": 1,
+      "grade": "UR",
+      "name": "尼尔斯·玻尔"
+    },
+    {
+      "pack": "base:1",
+      "label": "基础包",
+      "drew": 1,
+      "grade": "UR",
+      "name": "蒋介石"
+    },
+    {
+      "pack": "base:1",
+      "label": "基础包",
+      "drew": 1,
+      "grade": "UR",
+      "name": "穆罕默德二世"
+    },
+    {
+      "pack": "base:1",
+      "label": "基础包",
+      "drew": 1,
+      "grade": "UR",
+      "name": "穆罕默德"
+    },
+    {
+      "pack": "base:1",
+      "label": "基础包",
+      "drew": 1,
+      "grade": "UR",
+      "name": "米开朗琪罗"
+    },
+    {
+      "pack": "goldFamous:1",
+      "label": "黄金名人包",
+      "drew": 1,
+      "grade": "UR",
+      "name": "速不台"
+    },
+    {
+      "pack": "goldFamous:1",
+      "label": "黄金名人包",
+      "drew": 1,
+      "grade": "UR",
+      "name": "约翰·冯·诺伊曼"
+    },
+    {
+      "pack": "goldFamous:1",
+      "label": "黄金名人包",
+      "drew": 1,
+      "grade": "UR",
+      "name": "约瑟夫-路易·拉格朗日"
+    },
+    {
+      "pack": "goldFamous:1",
+      "label": "黄金名人包",
+      "drew": 1,
+      "grade": "UR",
+      "name": "孙武"
+    },
+    {
+      "pack": "goldFamous:1",
+      "label": "黄金名人包",
+      "drew": 1,
+      "grade": "UR",
+      "name": "费奥多尔·陀思妥耶夫斯基"
+    },
+    {
+      "pack": "goldFamous:1",
+      "label": "黄金名人包",
+      "drew": 1,
+      "grade": "UR",
+      "name": "但丁·阿利吉耶里"
+    },
+    {
+      "pack": "goldFamous:1",
+      "label": "黄金名人包",
+      "drew": 1,
+      "grade": "UR",
+      "name": "蒋介石"
+    },
+    {
+      "pack": "goldFamous:1",
+      "label": "黄金名人包",
+      "drew": 1,
+      "grade": "UR",
+      "name": "迈克尔·法拉第"
+    },
+    {
+      "pack": "goldFamous:1",
+      "label": "黄金名人包",
+      "drew": 1,
+      "grade": "UR",
+      "name": "亚里士多德"
+    },
+    {
+      "pack": "goldFamous:1",
+      "label": "黄金名人包",
+      "drew": 1,
+      "grade": "UR",
+      "name": "速不台"
+    },
+    {
+      "pack": "famous:1",
+      "label": "名人包",
+      "drew": 1,
+      "grade": "UR",
+      "name": "玛丽·居里"
+    },
+    {
+      "pack": "famous:1",
+      "label": "名人包",
+      "drew": 1,
+      "grade": "UR",
+      "name": "詹姆斯·克拉克·麦克斯韦"
+    },
+    {
+      "pack": "famous:1",
+      "label": "名人包",
+      "drew": 1,
+      "grade": "UR",
+      "name": "维尔纳·海森堡"
+    },
+    {
+      "pack": "famous:1",
+      "label": "名人包",
+      "drew": 1,
+      "grade": "UR",
+      "name": "尼古拉·哥白尼"
+    },
+    {
+      "pack": "famous:1",
+      "label": "名人包",
+      "drew": 1,
+      "grade": "UR",
+      "name": "穆罕默德"
+    },
+    {
+      "pack": "famous:1",
+      "label": "名人包",
+      "drew": 1,
+      "grade": "UR",
+      "name": "释迦牟尼"
+    },
+    {
+      "pack": "famous:1",
+      "label": "名人包",
+      "drew": 1,
+      "grade": "UR",
+      "name": "亨利·庞加莱"
+    },
+    {
+      "pack": "famous:1",
+      "label": "名人包",
+      "drew": 1,
+      "grade": "UR",
+      "name": "皮埃尔-西蒙·拉普拉斯"
+    },
+    {
+      "pack": "women:1",
+      "label": "女性包（走筛选池 drawFiltered）",
+      "drew": 1,
+      "grade": "UR",
+      "name": "玛丽·居里"
+    },
+    {
+      "pack": "women:1",
+      "label": "女性包（走筛选池 drawFiltered）",
+      "drew": 1,
+      "grade": "UR",
+      "name": "艾米·诺特"
+    },
+    {
+      "pack": "women:1",
+      "label": "女性包（走筛选池 drawFiltered）",
+      "drew": 1,
+      "grade": "UR",
+      "name": "艾米·诺特"
+    },
+    {
+      "pack": "women:1",
+      "label": "女性包（走筛选池 drawFiltered）",
+      "drew": 1,
+      "grade": "UR",
+      "name": "玛丽·居里"
+    },
+    {
+      "pack": "women:1",
+      "label": "女性包（走筛选池 drawFiltered）",
+      "drew": 1,
+      "grade": "UR",
+      "name": "玛丽·居里"
+    },
+    {
+      "pack": "women:1",
+      "label": "女性包（走筛选池 drawFiltered）",
+      "drew": 1,
+      "grade": "UR",
+      "name": "玛丽·居里"
+    },
+    {
+      "pack": "women:1",
+      "label": "女性包（走筛选池 drawFiltered）",
+      "drew": 1,
+      "grade": "UR",
+      "name": "玛丽·居里"
+    },
+    {
+      "pack": "women:1",
+      "label": "女性包（走筛选池 drawFiltered）",
+      "drew": 1,
+      "grade": "UR",
+      "name": "艾米·诺特"
+    },
+    {
+      "pack": "kid:1",
+      "label": "儿童包（走筛选池 + 年龄限制）",
+      "drew": 1,
+      "grade": "UR",
+      "name": "速不台"
+    },
+    {
+      "pack": "kid:1",
+      "label": "儿童包（走筛选池 + 年龄限制）",
+      "drew": 1,
+      "grade": "UR",
+      "name": "维尔纳·海森堡"
+    },
+    {
+      "pack": "kid:1",
+      "label": "儿童包（走筛选池 + 年龄限制）",
+      "drew": 1,
+      "grade": "UR",
+      "name": "威廉·莎士比亚"
+    },
+    {
+      "pack": "kid:1",
+      "label": "儿童包（走筛选池 + 年龄限制）",
+      "drew": 1,
+      "grade": "UR",
+      "name": "李白"
+    },
+    {
+      "pack": "kid:1",
+      "label": "儿童包（走筛选池 + 年龄限制）",
+      "drew": 1,
+      "grade": "UR",
+      "name": "亚伯拉罕·林肯"
+    },
+    {
+      "pack": "kid:1",
+      "label": "儿童包（走筛选池 + 年龄限制）",
+      "drew": 1,
+      "grade": "UR",
+      "name": "亚伯拉罕·林肯"
+    },
+    {
+      "pack": "kid:1",
+      "label": "儿童包（走筛选池 + 年龄限制）",
+      "drew": 1,
+      "grade": "UR",
+      "name": "迈克尔·法拉第"
+    },
+    {
+      "pack": "kid:1",
+      "label": "儿童包（走筛选池 + 年龄限制）",
+      "drew": 1,
+      "grade": "UR",
+      "name": "查尔斯·达尔文"
+    },
+    {
+      "pack": "europe:1",
+      "label": "欧洲包（走地区池）",
+      "drew": 1,
+      "grade": "UR",
+      "name": "孛儿只斤·铁木真"
+    },
+    {
+      "pack": "europe:1",
+      "label": "欧洲包（走地区池）",
+      "drew": 1,
+      "grade": "UR",
+      "name": "孙武"
+    },
+    {
+      "pack": "europe:1",
+      "label": "欧洲包（走地区池）",
+      "drew": 1,
+      "grade": "UR",
+      "name": "约瑟夫-路易·拉格朗日"
+    },
+    {
+      "pack": "europe:1",
+      "label": "欧洲包（走地区池）",
+      "drew": 1,
+      "grade": "UR",
+      "name": "弗雷德里克·肖邦"
+    },
+    {
+      "pack": "europe:1",
+      "label": "欧洲包（走地区池）",
+      "drew": 1,
+      "grade": "UR",
+      "name": "玛丽·居里"
+    },
+    {
+      "pack": "europe:1",
+      "label": "欧洲包（走地区池）",
+      "drew": 1,
+      "grade": "UR",
+      "name": "约瑟夫·斯大林"
+    },
+    {
+      "pack": "europe:1",
+      "label": "欧洲包（走地区池）",
+      "drew": 1,
+      "grade": "UR",
+      "name": "释迦牟尼"
+    },
+    {
+      "pack": "europe:1",
+      "label": "欧洲包（走地区池）",
+      "drew": 1,
+      "grade": "UR",
+      "name": "库尔特·哥德尔"
+    },
+    {
+      "pack": "past:1",
+      "label": "前世包（按名字生成，故意保持原逻辑）",
+      "drew": 1,
+      "grade": "N",
+      "name": "德米特·厄兹蒂尔克"
+    },
+    {
+      "pack": "past:1",
+      "label": "前世包（按名字生成，故意保持原逻辑）",
+      "drew": 1,
+      "grade": "N",
+      "name": "艾亚娜·砖窑户"
+    },
+    {
+      "pack": "past:1",
+      "label": "前世包（按名字生成，故意保持原逻辑）",
+      "drew": 1,
+      "grade": "N",
+      "name": "安东妮娅·安东尼乌斯"
+    },
+    {
+      "pack": "past:1",
+      "label": "前世包（按名字生成，故意保持原逻辑）",
+      "drew": 1,
+      "grade": "N",
+      "name": "伊西特·棕榈园人"
+    }
+  ],
+  "pageErrors": []
+}
